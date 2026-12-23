@@ -1,8 +1,8 @@
-# KerberosClaw 🐾
+# Bokuma 🐾
 
-**IoT × AI Agent × Harness Engineering**
+**[bokuma.kumate.app](https://bokuma.kumate.app)** ← 記得戴上護目鏡
 
-做 IoT 十幾年，從工廠裡會生鏽的 Modbus PLC 到客廳裡發光的 IKEA 檯燈都接過，中間的怪東西就不細數了。後來想想這些泡在協議湯裡的年資也不能白繳學費，於是包成 MCP Server 讓 AI 用人話操作；順手又刻了條 RAG pipeline，主要想搞懂「我用 LangChain」到底算不算懂 RAG。
+寫了十年 iPhone App，後來跑去接家電和工廠設備，從會生鏽的 Modbus PLC 到客廳裡發光的 IKEA 檯燈都接過，中間的怪東西就不細數了。這些泡在協議湯裡的年資不能白繳學費，於是包成 MCP Server 讓 AI 用人話操作；順手又從零刻了一條 RAG pipeline，沒抄捷徑，所以每個坑都親自踩過。
 
 最近多了一條軸：harness engineering — 不再急著自己寫 code，改去搭一個能讓 AI 寫 code 的工地：skills、hooks、memory layout、PM glue 全攤開放上來。想看就翻翻看，覺得有用拿去，覺得好笑算我賺到。
 
@@ -10,7 +10,7 @@
 
 | Project | One-liner |
 |---------|-----------|
-| [kc_rag_lab](https://github.com/KerberosClaw/kc_rag_lab) | 從零手刻 RAG pipeline，不用框架，因為「我用 LangChain」不算懂 RAG |
+| [kc_rag_lab](https://github.com/KerberosClaw/kc_rag_lab) | 從零手刻 RAG pipeline，不用框架，每個坑都親自踩過 |
 | [kc_iot_gateway](https://github.com/KerberosClaw/kc_iot_gateway) | 4 種協議的設備塞進 1 個 REST API + Dashboard + MCP Server |
 | [kc_modbus_mcp](https://github.com/KerberosClaw/kc_modbus_mcp) | AI 說「讀取溫度」而不是「讀 register 0x0000 的 float32」 |
 | [kc_tradfri_mcp](https://github.com/KerberosClaw/kc_tradfri_mcp) | 讓 AI 開關 IKEA 的燈，經由 CoAP/DTLS，因為事情從來沒有簡單過 |
