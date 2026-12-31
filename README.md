@@ -6,6 +6,15 @@
 
 最近多了一條軸：harness engineering — 不再急著自己寫 code，改去搭一個能讓 AI 寫 code 的工地：skills、hooks、memory layout、PM glue 全攤開放上來。想看就翻翻看，覺得有用拿去，覺得好笑算我賺到。
 
+## Papers
+
+| Paper | One-liner |
+|---------|-----------|
+| [合成測試低估了更換模型的影響嗎？](https://doi.org/10.5281/zenodo.25824574) | 為了省錢把 AI 換成便宜的模型，它就不來敲我了。氣到做成論文，結論是：還不能證明是模型害的 |
+| [新約定已經寫下，代理會去查嗎？](https://doi.org/10.5281/zenodo.25824580) | 明明記在本子上了，換個對話問它，照樣自信報舊答案。96 次錯 44 次，每次都是沒翻本子 |
+
+正式版是英文，[中文版、題目、資料和程式在這](https://github.com/KerberosClaw/kc_persona_agent_studies/blob/main/README_zh.md)，花幾秒就能重算一遍。都是預印本，還沒經過同儕審查。
+
 ## IoT × AI Agent × RAG
 
 | Project | One-liner |
